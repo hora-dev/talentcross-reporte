@@ -1,0 +1,24 @@
+server:
+  port: 8092
+
+spring:
+  application:
+    name: talentcross-reporte
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/talentcross_reporte_db
+    username: postgres
+    password: 1234
+    driver-class-name: org.postgresql.Driver
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    database-platform: org.hibernate.dialect.PostgreSQLDialect
+
+services:
+  empleado-ms:
+    url: http://localhost:8090
+  prestamo-ms:
+    url: http://localhost:8091
